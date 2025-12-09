@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <!-- Floating Particles -->
+    <script>
+        for(let i = 0; i < 20; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 20 + 's';
+            particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <nav>
+        <div class="logo">Jedah's portfolio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm Jedah</h1>
+            <p>Fashion Designer & Creative Developer</p>
+            <p style="color: #707070;">Crafting beautiful garments and UI design with passion</p>
+            <a href="#contact" class="cta-btn">Let's Create Together</a>
+            <div class="social-links">
+                <a href="#" class="social-btn">🐦</a>
+                <a href="#" class="social-btn">💼</a>
+                <a href="#" class="social-btn">📷</a>
+                <a href="#" class="social-btn">📧</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-pic">
+                <img src="jedah.png.jpg" alt="Fashion Designer">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-image">
+            <img src="faith.jpg.jpg" alt="Fashion Studio">
+        </div>
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>I am a senior high school graduate from the tailoring strand and now a 3rd-year BSIS student, growing in both creativity and technology. I love tailoring clothes, crafting handmade flower bouquets, and exploring UI design as different ways to express my creativity.</p>
+            <p>My journey began with a love for fabrics and design, which led me to study fashion design and develop expertise in pattern making, draping, and garment construction. I also have skills in UI design, which helps me showcase my skills.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">✂️</div>
+                <h3>Custom Dressmaking</h3>
+                <p>Wedding gowns, evening dresses, formal wear</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📐</div>
+                <h3>Pattern Making</h3>
+                <p>Custom patterns, alterations, fitting</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🧵</div>
+                <h3>Tailoring & Alterations</h3>
+                <p>Expert alterations, repairs, restyling</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>Fashion Design</h3>
+                <p>Sketching, fabric selection, color coordination</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript, portfolio websites, UI design</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">💐</div>
+                <h3> crafting handmade</h3>
+                <p>flower bouquets </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Creations</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="creation3.jpg" alt="Flower bouquet">
+                </div>
+                <div class="project-info">
+                    <h3>Flower bouquet</h3>
+                    <p>A flower bouquet is carefully arranged collection of flowers, often combined with greenery designed to be beautiful and convey emotions for special occasions.</p>
+                    <div class="project-tags">
+                        <span class="tag">Art</span>
+                        <span class="tag">Design</span>
+                        <span class="tag">Decor</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="creation2.jpg" alt="Blouse">
+                </div>
+                <div class="project-info">
+                    <h3>Dotted Deligh Blouse</h3>
+                    <p>a stylish and comfortable women's garment worn on the upper body, often made from soft or lightweight fabrics.</p>
+                    <div class="project-tags">
+                        <span class="tag">Formal</span>
+                        <span class="tag">Silk</span>
+                        <span class="tag">Draping</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="Capture.PNG" alt="portfolio web">
+                </div>
+                <div class="project-info">
+                    <h3>Fashion Portfolio Website</h3>
+                    <p>Responsive website designed to showcase fashion collections and connect with clients.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-container">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="cta-btn" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Jedah's Atelier. Designed with ❤️</p>
+    </footer>
+
+</body>
+</html>
